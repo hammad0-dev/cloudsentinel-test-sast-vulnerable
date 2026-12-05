@@ -13,3 +13,4 @@
 | CWE-327 | Weak cryptography | `app.py`: `hash_password` (MD5), `make_token` (SHA-1) |
 
 Expected result: the SAST stage reports CRITICAL/HIGH findings and the pipeline stops before Dependency, IaC, DAST and Promote.
+test1
